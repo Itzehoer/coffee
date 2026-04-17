@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=Covered+By+Your+Grace&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+}
+
+body {
+    font-family: "Raleway", sans-serif;
+    font-weight: 500;
+    background-color: white;
+}
+
+.header {
+    height: 400px;
+    background-image: url("../Images/coffee.jpeg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+h1 {
+    font-size: 100px;
+    font-family: "Covered By Your Grace", cursive;
+    color: #FF3E12;
+    text-align: center;
+}
+
+ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    padding: 20px;
+}
+
+/* Убираем маркеры (точки) у списка и центрируем сам список */
+ul {
+    list-style-type: none; /* Убираем точки */
+    padding: 0;
+    margin: 50px auto;     /* Отступ сверху/снизу и центрирование блока */
+    width: 80%;            /* Ограничиваем ширину, чтобы текст не растягивался на весь экран */
+}
+
+/* Оформляем каждую страну как карточку */
+li {
+    margin-bottom: 40px;   /* Расстояние между странами */
+    text-align: center;    /* Центрируем текст внутри карточки */
+    padding: 20px;
+    border-bottom: 1px solid #eee; /* Легкая линия для разделения */
+}
+
+/* Стили для заголовков стран */
+h2 {
+    font-size: 32px;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+/* Стили для текста описания */
+p {
+    line-height: 1.6;      /* Увеличиваем межстрочный интервал для читаемости */
+    color: #555;
+    margin-bottom: 20px;
+    text-align: justify;   /* Выравнивание текста по ширине */
+}
+
+/* Оформление ссылок */
+a {
+    display: inline-block;
+    color: #FF3E12;
+    text-decoration: none;
+    font-weight: bold;
+    border: 1px solid #FF3E12;
+    padding: 10px 20px;
+    border-radius: 5px;    /* Скругленные углы */
+    transition: 0.3s;      /* Плавный эффект при наведении */
+}
+
+/* Эффект при наведении на ссылку */
+a:hover {
+    background-color: #FF3E12;
+    color: white;
+}
+
+.header {
+    height: 400px;
+    background-image: url("../Images/coffee.jpeg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+
+    /* Добавьте эти 3 строки для центрирования h1 внутри */
+    display: flex;
+    justify-content: center; /* Центр по горизонтали */
+    align-items: center;     /* Центр по вертикали */
+}
+
+h1 {
+    font-size: 100px;
+    font-family: "Covered By Your Grace", cursive;
+    color: #FF3E12;
+    margin: 0; /* Убираем лишние отступы, чтобы не сбивать центр */
+    /* Добавьте эти 3 строки для центрирования h1 внутри */
+    display: flex;
+    justify-content: center; /* Центр по горизонтали */
+    align-items: center;     /* Центр по вертикали */
+}
